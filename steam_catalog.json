@@ -1,0 +1,366 @@
+[
+{
+ 
+"Nome": "Balatro",
+ 
+"Prezzo": 13.99,
+ 
+"Possessore": ["TheYellowOne", "BigBoiBananone"],
+ 
+"Generi": ["Giocatore singolo", "Stile Rogue", "Giochi di carte", "Strategia"],
+ 
+"Sviluppatore": "LocalThunk",
+ 
+"Editore": "Playstack"
+ 
+},
+{
+ 
+"Nome": "Buckshot Roulette",
+ 
+"Prezzo": 2.99,
+ 
+"Possessore": ["TheYellowOne", "BigBoiBananone", "Choppy Z", "Fares", "_fenomeno_"],
+ 
+"Generi": ["Multigiocatore", "Gioco d'azzardo", "Dark", "Prima persona"],
+ 
+"Sviluppatore": "Mike Klubnika",
+ 
+"Editore": "CRITICAL REFLEX"
+ 
+},
+{
+ 
+"Nome": "Batman: Arkham City - Game of the Year Edition",
+ 
+"Prezzo": 19.99,
+ 
+"Possessore": ["BigBoiBananone", "_fenomeno_"],
+ 
+"Generi": ["Azione", "Mondo aperto", "Stealth", "Supereroi"],
+ 
+"Sviluppatore": "Rocksteady Studios",
+ 
+"Editore": "WB Games"
+ 
+},
+{
+ 
+"Nome": "Detroit: Become Human",
+ 
+"Prezzo": 39.99,
+ 
+"Possessore": ["_fenomeno_"],
+ 
+"Generi": ["Scelte e Conseguenze", "Storia ben curata", "Più finali", "Cinematorgafici"],
+ 
+"Sviluppatore": "Quantic Dream",
+ 
+"Editore": "Quantic Dream"
+ 
+},
+{
+ 
+"Nome": "The Walking Dead: The Telltale Definitive Series",
+ 
+"Prezzo": 48.99,
+ 
+"Possessore": ["TheYellowOne"],
+ 
+"Generi": ["Scelte e Conseguenze", "Storia ben curata", "Più finali", "Colonna Sonora Eccezionale"],
+ 
+"Sviluppatore": "Skybound Games",
+ 
+"Editore": "Skybound Games"
+ 
+},
+{
+ 
+"Nome": "Don't Starve Together",
+ 
+"Prezzo": 14.99,
+ 
+"Possessore": ["TheYellowOne", "Fares", "Choppy Z", "BigBoiBananone"],
+ 
+"Generi": ["Sopravvivenza","Sandbox","Avventura","Indie"],
+ 
+"Sviluppatore": "Klei Entertainment",
+ 
+"Editore": "Klei Entertainment"
+ 
+},
+{
+ 
+"Nome": "Devil May Cry 5",
+ 
+"Prezzo": 14.99,
+ 
+"Possessore": ["_fenomeno_", "Choppy Z", "BigBoiBananone"],
+ 
+"Generi": ["Azione", "Hack and Slash", "Colonna Sonora eccezionale", "Demoni"],
+ 
+"Sviluppatore": "CAPCOM Co., Ltd.",
+ 
+"Editore": "CAPCOM Co., Ltd."
+ 
+},
+{
+ 
+  "Nome": "The Binding Of Isaac: Rebirth",
+ 
+  "Prezzo": 14.99,
+ 
+  "Possessore": ["BigBoiBananone"],
+ 
+  "Generi": ["Azione","Rogue-Like","Indie","Dungeon Crawler"],
+ 
+  "Sviluppatore": "Nicalis, Inc., Edmund McMillen",
+ 
+  "Editore": "Nicalis, Inc."
+ 
+},
+{
+ 
+  "Nome": "DRAGON BALL: Sparking! ZERO",
+ 
+  "Prezzo": 69.99,
+ 
+  "Possessore": ["BigBoiBananone", "Choppy Z", "_fenomeno_"],
+ 
+  "Generi": ["Multigiocatore","Anime","Azione","Lotta"],
+ 
+  "Sviluppatore": "Spike Chunsoft Co., Ltd.",
+ 
+  "Editore": "Bandai Namco Entertainment"
+ 
+},
+{
+ 
+  "Nome": "Celeste",
+ 
+  "Prezzo": 19.99,
+ 
+  "Possessore": ["BigBoiBananone"],
+ 
+  "Generi": ["Indie", "Platform 2D", "Avventura", "Azione"],
+ 
+  "Sviluppatore": "Maddy Makes Games Inc., Extremely OK Games, Ltd.",
+ 
+  "Editore": "Maddy Makes Games Inc."
+ 
+},
+{
+ 
+  "Nome": "DOOM",
+ 
+  "Prezzo": 19.99,
+ 
+  "Possessore": ["BigBoiBananone"],
+ 
+  "Generi": ["Azione","Sci-Fi","Violenza","Demoni"],
+ 
+  "Sviluppatore": "id Software",
+ 
+  "Editore": "Bethesda Softworks"
+ 
+},
+{
+ 
+  "Nome": "DOOM Eternal",
+ 
+  "Prezzo": 39.99,
+ 
+  "Possessore": ["BigBoiBananone"],
+ 
+  "Generi": ["Azione", "Sparatutto In Prima Persona (FPS)", "Sci-Fi", "Violenza"],
+ 
+  "Sviluppatore": "id Software",
+ 
+  "Editore": "Bethesda Softworks"
+ 
+},
+{
+ 
+  "Nome": "The Elder Scrolls V: Skyrim Special Edition",
+ 
+  "Prezzo": 39.99,
+ 
+  "Possessore": ["_fenomeno_"],
+ 
+  "Generi": ["Mondo aperto","Fantasy","Avventura","Azione"],
+ 
+  "Sviluppatore": "Bethesda Game Studios",
+ 
+  "Editore": "Bethesda Softworks"
+ 
+},
+{
+ 
+  "Nome": "Half-Life",
+ 
+  "Prezzo": 9.99,
+ 
+  "Possessore": ["BigBoiBananone", "TheYellowOne", "Choppy Z"],
+ 
+  "Generi": ["Sparatutto In Prima Persona (FPS)","Azione","Sci-Fi","Singleplayer"],
+ 
+  "Sviluppatore": "Valve",
+ 
+  "Editore": "Valve"
+ 
+},
+{
+ 
+  "Nome": "Half-Life 2",
+ 
+  "Prezzo": 9.99,
+ 
+  "Possessore": ["TheYellowOne","BigBoiBananone","Fares"],
+ 
+  "Generi": ["Sparatutto In Prima Persona (FPS)","Azione","Sci-Fi","Singleplayer"],
+ 
+  "Sviluppatore": "Valve",
+ 
+  "Editore": "Valve"
+ 
+},
+{
+ 
+  "Nome": "Hotline Miami",
+ 
+  "Prezzo": 9.99,
+ 
+  "Possessore": ["Choppy Z"],
+ 
+  "Generi": ["Azione","Indie","Sparatutto Top-Down","Violenza"],
+ 
+  "Sviluppatore": "Dennaton Games",
+ 
+  "Editore": "Devolver Digital"
+ 
+},
+{
+ 
+  "Nome": "Hotline Miami 2: Wrong Number",
+ 
+  "Prezzo": 14.99,
+ 
+  "Possessore": ["TheYellowOne"],
+ 
+  "Generi": ["Azione","Indie","Sparatutto Top-Down", "Violenza"],
+ 
+  "Sviluppatore": "Dennaton Games",
+ 
+  "Editore": "Devolver Digital"
+ 
+},
+{
+ 
+  "Nome": "Undertale",
+ 
+  "Prezzo": 9.99,
+ 
+  "Possessore": ["BigBoiBananone", "Fares"],
+ 
+  "Generi": ["GDR (Gioco Di Ruolo)","Indie","Rompicapo","Colonna Sonora Eccezionale"],
+ 
+  "Sviluppatore": "Toby Fox",
+ 
+  "Editore": "Toby Fox"
+ 
+},
+{
+ 
+  "Nome": "Terraria",
+ 
+  "Prezzo": 9.99,
+ 
+  "Possessore": ["Fares"],
+ 
+  "Generi": ["Avventura","Indie","Sandbox","Sopravvivenza"],
+ 
+  "Sviluppatore": "Re-Logic",
+ 
+  "Editore": "Re-Logic"
+ 
+},
+{
+  "Nome":" BioShock Remastered",
+ 
+  "Prezzo": 19.99,
+ 
+  "Possessore": ["BigBoiBananone"],
+ 
+  "Generi": ["Sparatutto In Prima Persona (FPS)", "Avventura", "Distopico", "Storia Ricca"],
+ 
+  "Sviluppatore": "Blind Squirrel Games, Irrational Games",
+ 
+  "Editore": "2K"
+},
+{
+  "Nome": "Spelunky 2",
+ 
+  "Prezzo": 19.99,
+ 
+  "Possessore": ["Choppy Z", "BigBoiBananone"],
+ 
+  "Generi": ["Indie", "Roguelike", "Avventura", "Azione"],
+ 
+  "Sviluppatore": "Mossmouth",
+ 
+  "Editore": "Mossmouth, LLC"
+},
+{
+  "Nome": "Portal 2",
+ 
+  "Prezzo": 9.99,
+ 
+  "Possessore": ["BigBoiBananone"],
+ 
+  "Generi": ["Rompicapo", "Avventura", "Co-Op", "Fisica"],
+ 
+  "Sviluppatore": "Valve",
+ 
+  "Editore": "Valve"
+},
+{
+  "Nome": "Stick Fight: The Game",
+ 
+  "Prezzo": 4.99,
+ 
+  "Possessore": ["BigBoiBananone", "TheYellowOne", "Choppy Z"],
+ 
+  "Generi": ["Azione", "Indie", "PvP", "Fisica"],
+ 
+  "Sviluppatore": "Landfall West",
+ 
+  "Editore": "Landfall"
+},
+{
+  "Nome": "Scarlet Hollow",
+ 
+  "Prezzo": 24.99,
+ 
+  "Possessore": ["TheYellowOne"],
+ 
+  "Generi": ["Avventura", "Indie", "GDR (Gioco Di Ruolo)", "Horror"],
+ 
+  "Sviluppatore": "Black Tabby Games",
+ 
+  "Editore": "Black Tabby Games"
+},
+{
+  "Nome": "Fallout: New Vegas",
+ 
+  "Prezzo": 9.99,
+ 
+  "Possessore": ["TheYellowOne"],
+ 
+  "Generi": ["GDR (Gioco Di Ruolo)","Mondo aperto","Distopico","Sci-Fi"],
+ 
+  "Sviluppatore": "Obsidian Entertainment",
+ 
+  "Editore": "Bethesda Softworks"
+}
+]
+ 
